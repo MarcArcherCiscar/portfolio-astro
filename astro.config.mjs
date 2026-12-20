@@ -6,6 +6,9 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'auto' },
   compressHTML: true,
+  // Emits a <meta http-equiv="content-security-policy"> per page with hashes
+  // for every inline script and style, so no 'unsafe-inline' is needed.
+  security: { csp: true },
   prefetch: { defaultStrategy: 'hover' },
   integrations: [
     sitemap({

@@ -76,13 +76,13 @@ export type Copy = {
 const SHARED_LINES: ContactLine[] = [
   ["linkedin", "marc-archer-ciscar", "https://www.linkedin.com/in/marc-archer-ciscar/"],
   ["github", "MarcArcherCiscar", "https://github.com/MarcArcherCiscar"],
-  ["email", "marcarcher1999@gmail.com", "mailto:marcarcher1999@gmail.com"],
+  ["email", "hola@marcarcher.dev", "mailto:hola@marcarcher.dev"],
 ];
 
 export const COPY: Record<Lang, Copy> = {
   es: {
     meta: {
-      title: "Marc Archer Ciscar — Tech Lead & Full Stack Engineer · Valencia",
+      title: "Marc Archer Ciscar — Tech Lead y desarrollador full stack en Valencia",
       description:
         "Marc Archer Ciscar — Tech Lead y Full Stack Engineer en Valencia. 7 años construyendo e-commerce, SaaS, software a medida y herramientas internas. Astro, Svelte, Rust, TypeScript, Vue, Flutter.",
     },
@@ -286,7 +286,7 @@ export const COPY: Record<Lang, Copy> = {
   },
   en: {
     meta: {
-      title: "Marc Archer Ciscar — Tech Lead & Full Stack Engineer · Valencia",
+      title: "Marc Archer Ciscar — Tech Lead & Full Stack Engineer · Valencia, Spain",
       description:
         "Marc Archer Ciscar — Tech Lead and Full Stack Engineer in Valencia, Spain. 7 years shipping e-commerce, SaaS, custom software and internal tools. Astro, Svelte, Rust, TypeScript, Vue, Flutter.",
     },

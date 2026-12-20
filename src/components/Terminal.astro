@@ -44,7 +44,7 @@ const payload = {
 
 <script type="application/json" data-term-data set:html={JSON.stringify(payload)}></script>
 
-<script is:inline>
+<script>
   (() => {
     const root = document.querySelector("[data-term]");
     if (!root) return;
