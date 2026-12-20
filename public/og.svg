@@ -42,7 +42,7 @@
   <line x1="60" y1="572" x2="1140" y2="572" stroke="#1d211c" stroke-dasharray="4 4"/>
   <g fill="#8c9389" font-size="16">
     <text x="60" y="600">construido a mano · sin trackers · sin cookies</text>
-    <text x="1140" y="600" text-anchor="end">marcarcherciscar.com</text>
+    <text x="1140" y="600" text-anchor="end">marcarcher.dev</text>
   </g>
 
   <rect width="1200" height="630" fill="url(#vignette)"/>

@@ -1,0 +1,14 @@
+# The site moved to https://marcarcher.dev (Cloudflare Pages) on 2026-12-20.
+# Netlify keeps the old domain alive only to 301 every URL to the new one,
+# keeping the path so /en/ lands on /en/.
+[[redirects]]
+  from = "https://www.marcarcherciscar.com/*"
+  to = "https://marcarcher.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://marcarcherciscar.com/*"
+  to = "https://marcarcher.dev/:splat"
+  status = 301
+  force = true

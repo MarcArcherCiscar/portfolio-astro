@@ -46,4 +46,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://www.marcarcherciscar.com/sitemap-index.xml
+Sitemap: https://marcarcher.dev/sitemap-index.xml

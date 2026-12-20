@@ -1,4 +1,4 @@
-# marcarcherciscar.com
+# marcarcher.dev
 
 Portfolio personal de **Marc Archer Ciscar** — Tech Lead / Full Stack Engineer en
 Valencia. Estética brutalist terminal, bilingüe (ES/EN), estático y rápido.
@@ -115,8 +115,13 @@ npm run preview      # servir dist/ localmente
 node scripts/generate-assets.mjs   # regenerar og.png y apple-touch-icon.png
 ```
 
-Despliegue: cualquier static host (Cloudflare Pages, Netlify, Vercel, GitHub
-Pages). No requiere runtime de Node.
+Despliegue: `npm run deploy` publica `dist/` en https://marcarcher.dev
+(Cloudflare, Worker solo de assets, config en `cloudflare.config.ts`). Es
+manual: un push a `main` NO actualiza marcarcher.dev.
+
+`www.marcarcher.dev` → `marcarcher.dev` con una regla de redirección de la
+zona. El dominio antiguo `marcarcherciscar.com` sigue en Netlify solo para
+redirigir con 301 a `marcarcher.dev` (`netlify.toml`).
 
 ---
 

@@ -9,3 +9,4 @@ dist/
 
 # legacy reference files (pre-Astro rewrite) — local only
 _legacy/
+.cloudflare/

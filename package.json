@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "deploy": "astro build && cf deploy ./dist"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
@@ -16,6 +17,8 @@
     "astro": "^6.3.3"
   },
   "devDependencies": {
-    "lightningcss": "^1.32.0"
+    "cf": "^1.2.0",
+    "lightningcss": "^1.32.0",
+    "wrangler": "^4.176.0"
   }
 }
