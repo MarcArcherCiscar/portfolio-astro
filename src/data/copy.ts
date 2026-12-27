@@ -67,7 +67,7 @@ export type Copy = {
     cv: string;
     exit: string;
   };
-  foot: { built: string; year: string };
+  foot: { built: string; year: string; side: string };
   langSwitch: { es: string; en: string };
   sysSpecs: [label: string, value: string][];
   log: [time: string, msg: string][];
@@ -262,6 +262,7 @@ export const COPY: Record<Lang, Copy> = {
     },
     foot: {
       built: "Construido a mano · Sin trackers · Sin cookies",
+      side: "Webs para negocios pequeños:",
       year: "valencia · 2026",
     },
     langSwitch: { es: "ES", en: "EN" },
@@ -466,6 +467,7 @@ export const COPY: Record<Lang, Copy> = {
     },
     foot: {
       built: "Hand-built · No trackers · No cookies",
+      side: "Websites for small local businesses:",
       year: "valencia · 2026",
     },
     langSwitch: { es: "ES", en: "EN" },
